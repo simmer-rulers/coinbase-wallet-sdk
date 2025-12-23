@@ -1,0 +1,8 @@
+# Default owner for everything
+* @simmer-rulers
+
+# SDK source (adjust if your repo uses a different layout)
+src/** @simmer-rulers
+
+# Tooling/scripts (adjust as needed)
+scripts/** @simmer-rulers
